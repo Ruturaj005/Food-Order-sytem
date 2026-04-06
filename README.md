@@ -1,4 +1,4 @@
-# Masala Mingle - Food Ordering Website
+ Food Ordering Website
 Masala Mingle is a food ordering website built using Vite and React. It aims to provide users with a seamless experience to browse through various cuisines, select dishes, and place orders online.
 
 ## Features

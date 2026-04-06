@@ -29,36 +29,6 @@ Styled Components: CSS-in-JS library for styling React components.
 Stripe: Payment processing platform for handling transactions securely.
 Getting Started
 
-To get a local copy up and running follow these simple steps.
 
-## Prerequisites
-
-Before you begin, ensure you have met the following requirements:
-
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
-
-## Install node modules
-```bash
-npm install
-```
-
-### Run Locally
-
-To run **Masala-Mingle** locally, run this command on your git bash:
-
-Linux and macOS:
-
-```bash
-sudo git clone https://github.com/pg-29/Masala-Mingle.git
-```
-
-Windows:
-
-```bash
-git clone https://github.com/pg-29/Masala-Mingle.git
-```
-## License
-
-Distributed under the MIT License. See **LICENSE** for more information.
 
 ## Thank You

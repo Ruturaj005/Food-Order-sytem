@@ -1,5 +1,4 @@
- Food Ordering Website
-Masala Mingle is a food ordering website built using Vite and React. It aims to provide users with a seamless experience to browse through various cuisines, select dishes, and place orders online.
+ Food Ordering Website is a food ordering website built using Vite, React, Node.js , Express.js and Mondodb. It aims to provide users with a seamless experience to browse through various cuisines, select dishes, and place orders online.
 
 ## Features
 
@@ -18,7 +17,7 @@ Masala Mingle is a food ordering website built using Vite and React. It aims to 
 
 
 ## Technologies Used
-HTML, CSS, JavaScript
+HTML, CSS, JavaScript, Node.js, Express.js, MongoDB
 
 Vite: A modern build tool that serves your code via native ES module imports during development.
 
